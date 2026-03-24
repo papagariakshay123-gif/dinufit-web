@@ -1,0 +1,175 @@
+
+/* FAQ Section */
+#faqs {
+    padding: 15rem 5%;
+  background: linear-gradient(180deg, #000000 20%, #1a1f3a 50%, #080101 100%);
+    position: relative;
+}
+
+.faq-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.faq-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(3, 199, 248);
+    margin-bottom: 3rem;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.faq-grid {
+    margin-top: 4rem;
+}
+
+.faq-grid-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: center;
+    color: #fff8f0;
+    margin-bottom: 4rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.faq-card {
+  background: rgba(0, 0, 0, 0.5);
+    padding: 2.5rem 3rem;
+    margin-bottom: 1.5rem;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.faq-card:hover {
+    border-color: #A8B5A0;
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.faq-card h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ad3131;
+    margin-bottom: 1.2rem;
+    line-height: 1.3;
+}
+
+.faq-card p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #2C3E50;
+}
+
+.faq-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.faq-card ul li {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #ffffff;
+    padding-left: 2rem;
+    position: relative;
+    margin-bottom: 0.8rem;
+}
+
+.faq-card ul li:last-child {
+    margin-bottom: 0;
+}
+
+/* Default symbol for answers starting with "Yes" */
+.faq-card ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #22ff00;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Cross symbol for answers starting with "No" */
+.faq-card ul li:first-child::before {
+    content: '✓';
+    color: #29c511;
+}
+
+/* Target FAQ cards where the answer starts with "No" */
+.faq-card:has(ul li:first-child:first-letter) ul li::before {
+    content: '✓';
+    color: #35d61c;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #faqs {
+        padding: 5rem 5%;
+    }
+
+    .faq-title {
+        font-size: 2.5rem;
+    }
+
+    .faq-grid-title {
+        font-size: 1.2rem;
+        margin-bottom: 3rem;
+    }
+
+    .faq-card {
+        padding: 2rem;
+    }
+
+    .faq-card h2 {
+        font-size: 1.3rem;
+    }
+
+    .faq-card ul li {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .faq-title {
+        font-size: 2rem;
+    }
+
+    .faq-grid-title {
+        font-size: 1.1rem;
+    }
+
+    .faq-card {
+        padding: 1.5rem;
+    }
+
+    .faq-card h2 {
+        font-size: 1.2rem;
+    }
+}
+
+
+/* Default tick mark for "yes" answers */
+.faq-card.yes ul li::before {
+    content: '✓';
+    color: #38c223;
+}
+
+/* Cross mark for "no" answers */
+.faq-card.no ul li::before {
+    content: '✕';
+    color: #ec4f16;
+}
+
+
+
+
